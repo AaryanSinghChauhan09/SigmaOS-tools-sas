@@ -1,7 +1,7 @@
 [component]
 name = "SigmaOS-tools-sas"
 tier = 2
-stability = "scaffold"
+stability = "beta"
 language = "rust"
 description = "tools sas component"
 upstream = []
