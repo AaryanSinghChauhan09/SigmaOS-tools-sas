@@ -1,6 +1,6 @@
 ---
 name: sigmaos-tools-sas-maintenance
-description: Maintain SigmaOS-tools-sas (system): tools sas component
+description: "Maintain SigmaOS-tools-sas (system): tools sas component"
 ---
 
 # SigmaOS-tools-sas Maintenance & Parity Skill
