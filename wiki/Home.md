@@ -4,7 +4,7 @@ tools sas component
 
 ## Overview
 
-`SigmaOS-tools-sas` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-tools-sas` — SAS data step variable and format model for SigmaOS statistical bridge. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
