@@ -7,7 +7,7 @@ description = "SAS data step variable and format model for SigmaOS statistical b
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["tools-sas", "sigmaos-tools-sas"]
 depends_on = []
 
 [maturity]
