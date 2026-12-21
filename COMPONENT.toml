@@ -3,7 +3,7 @@ name = "SigmaOS-tools-sas"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "tools sas component"
+description = "SAS data step variable and format model for SigmaOS statistical bridge"
 upstream = []
 
 [contract]

@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** tools sas component
+- **Description:** SAS data step variable and format model for SigmaOS statistical bridge
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-tools-sas` · Version `0.1.0` · Kind `component` · Category `Components`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
