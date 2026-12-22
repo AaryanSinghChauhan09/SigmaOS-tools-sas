@@ -1,6 +1,6 @@
 # SigmaOS-tools-sas
 
-- **Description:** tools sas component
+- **Description:** SAS data step variable and format model for SigmaOS statistical bridge
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~182 non-empty LOC
 - **Tests:** `tests/` present
