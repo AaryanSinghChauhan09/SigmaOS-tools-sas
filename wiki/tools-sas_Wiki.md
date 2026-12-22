@@ -4,7 +4,7 @@ tools sas component
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `tools-sas`, `sigmaos-tools-sas`
 - **Maturity:** Implemented
 - **Language:** rust
 
