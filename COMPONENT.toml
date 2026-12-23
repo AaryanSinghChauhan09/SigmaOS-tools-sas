@@ -4,6 +4,7 @@ tier = 2
 stability = "beta"
 language = "rust"
 description = "SAS data step variable and format model for SigmaOS statistical bridge"
+license = "GPL-3.0-or-later"
 upstream = []
 
 [contract]
